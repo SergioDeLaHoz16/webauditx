@@ -1,0 +1,121 @@
+{
+  "url": "https://aulaweb.unicesar.edu.co",
+  "hostname": "aulaweb.unicesar.edu.co",
+  "timestamp": "20251112_191015",
+  "availability": {
+    "status_code": 200,
+    "ok": true,
+    "final_url": "https://aulaweb.unicesar.edu.co/"
+  },
+  "response_time": {
+    "response_time_ms": 345
+  },
+  "ssl_certificate": {
+    "valid": true,
+    "notAfter": "Jun 17 23:59:59 2026 GMT",
+    "expires_in_days": 217
+  },
+  "security_headers": {
+    "headers_present": {
+      "Content-Security-Policy": false,
+      "Strict-Transport-Security": true,
+      "X-Frame-Options": false,
+      "X-Content-Type-Options": false,
+      "Referrer-Policy": false,
+      "Permissions-Policy": false
+    },
+    "cookie_flags": {
+      "secure_flag": false,
+      "httponly_flag": false
+    },
+    "raw_headers": {
+      "Date": "Wed, 12 Nov 2025 19:10:24 GMT",
+      "Content-Type": "text/html; charset=utf-8",
+      "Content-Length": "14706",
+      "Connection": "keep-alive",
+      "Server": "Apache",
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+      "Expires": "Mon, 20 Aug 1969 09:23:00 GMT",
+      "Cache-Control": "no-store, no-cache, must-revalidate, no-transform",
+      "Pragma": "no-cache",
+      "Content-Language": "es",
+      "Content-Script-Type": "text/javascript",
+      "Content-Style-Type": "text/css",
+      "X-UA-Compatible": "IE=edge",
+      "Last-Modified": "Wed, 12 Nov 2025 19:10:24 GMT",
+      "Accept-Ranges": "none",
+      "Vary": "Accept-Encoding",
+      "Content-Encoding": "gzip"
+    }
+  },
+  "links_and_metadata": {
+    "title": "Página Principal | Aulaweb",
+    "description": "",
+    "internal_links_count": 35,
+    "external_links_count": 9,
+    "sample_internal": [
+      "https://aulaweb.unicesar.edu.co#maincontent",
+      "https://aulaweb.unicesar.edu.co",
+      "https://aulaweb.unicesar.edu.co/login/index.php",
+      "https://aulaweb.unicesar.edu.co#snap-site-carousel",
+      "https://aulaweb.unicesar.edu.co#snap-site-carousel",
+      "https://aulaweb.unicesar.edu.co/course/index.php?categoryid=19",
+      "https://aulaweb.unicesar.edu.co/course/index.php?categoryid=20",
+      "https://aulaweb.unicesar.edu.co/course/index.php?categoryid=21"
+    ],
+    "sample_external": [
+      "https://drive.google.com/file/d/1_n-_KNwODUG2tRsCj1M4-dBkTmGHtunH/view?usp=sharing",
+      "https://drive.google.com/file/d/1QotvZiXq9Ou_n8vVg0cG1JE7qmZy3Bv7/view?usp=sharing",
+      "https://drive.google.com/file/d/1TVvdiXgX2RIzoCbWgDk5hyQpKAc7s_Nc/view?usp=sharing",
+      "javascript:void(0);",
+      "https://www.facebook.com/Universidad-Popular-del-Cesar-185019634917416/",
+      "https://www.youtube.com/channel/UCnL98navgkeLZnd6IxQmIUA",
+      "https://es.openlms.net/",
+      "https://moodle.com/"
+    ],
+    "total_images": 23,
+    "images_missing_alt": 6,
+    "sample_images_missing_alt": [
+      "//aulaweb.unicesar.edu.co/pluginfile.php/1/theme_snap/fs_one_image/1762847696/pagina-web-27.jpg",
+      "//aulaweb.unicesar.edu.co/pluginfile.php/1/theme_snap/fs_two_image/1762847696/pagina-web-28.jpg",
+      "//aulaweb.unicesar.edu.co/pluginfile.php/1/theme_snap/fs_three_image/1762847696/pagina-web-29.jpg",
+      "https://aulaweb.unicesar.edu.co/pluginfile.php/26886/mod_forum/post/56154/Aulaweb_V1.jpg",
+      "https://aulaweb.unicesar.edu.co/pluginfile.php/26886/mod_forum/post/56153/Educaci%C3%B3n_V1.jpg",
+      "https://aulaweb.unicesar.edu.co/pluginfile.php/26886/mod_forum/post/56152/Salud_V1.jpg"
+    ]
+  },
+  "technologies": {
+    "technologies": [
+      "Moodle"
+    ]
+  },
+  "dast": [],
+  "site_files": {
+    "robots_txt": false,
+    "sitemap_xml": false
+  },
+  "subdomains": {
+    "note": "Subdominios no solicitados (include_subdomains=False)"
+  },
+  "sast": {
+    "note": "No se proporcionó source_path para SAST."
+  },
+  "risk_summary": {
+    "high": [
+      "Missing HSTS"
+    ],
+    "medium": [
+      "Missing X-Frame-Options",
+      "No CSP"
+    ],
+    "low": [
+      "Imágenes sin atributo alt"
+    ],
+    "recommendations": [
+      "Agregar Strict-Transport-Security con max-age apropiado.",
+      "Definir Content-Security-Policy para mitigar XSS.",
+      "Añadir X-Frame-Options: DENY o SAMEORIGIN.",
+      "Añadir alt descriptive en imágenes."
+    ]
+  }
+}

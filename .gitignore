@@ -1,0 +1,39 @@
+# Entornos virtuales
+venv/
+.venv/
+
+# Cachés y compilados de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.pkl
+*.log
+
+# Archivos de build
+build/
+dist/
+*.egg-info/
+
+# Configuración de IDE/editor
+.vscode/
+.idea/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Configuración/env
+.env
+*.env
+
+# Archivos temporales
+*.tmp
+*.bak
+
+# Resultados o reportes generados
+reports/*.json
+reports/*.txt
+reports/output/
+reports/results/
